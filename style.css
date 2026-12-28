@@ -56,3 +56,35 @@ body {
 .sidebar nav a:hover {
     background: #0e625f;
 }
+/* KONTEN UTAMA */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #718096;
+}
+
+.admin {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    color: #167d79;
+    font-weight: bold;
+}
+
