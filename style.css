@@ -88,3 +88,44 @@ header p {
     font-weight: bold;
 }
 
+/* DASHBOARD */
+section {
+    margin-bottom: 30px;
+}
+ 
+section h2 {
+    margin-bottom: 20px;
+}
+ 
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+ 
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+ 
+.card p {
+    color: #718096;
+    margin-bottom: 15px;
+}
+ 
+.card h2 {
+    font-size: 30px;
+    color: #167d79;
+    margin: 0;
+}
+ 
+/* PANEL */
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+ 
